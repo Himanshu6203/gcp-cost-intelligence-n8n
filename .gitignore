@@ -1,0 +1,12 @@
+.env
+*.env
+credentials.json
+*-credentials.json
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+secrets/
+private/
+
+n8n/workflow-before-render.json
